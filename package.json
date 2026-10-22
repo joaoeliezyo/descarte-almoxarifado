@@ -1,0 +1,20 @@
+{
+  "name": "almoxarifado-jucepi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de cadastro e consulta de itens de almoxarifado da JUCEPI",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.0",
+    "sharp": "^0.35.3"
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almoxarifado - Cadastrar Item</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <span class="navbar-titulo">Almoxarifado JUCEPI</span>
+      <div class="navbar-links">
+        <a href="/index.html">Itens</a>
+        <a href="/relatorios.html">Relatórios</a>
+        <a href="/cadastro.html" class="ativo">Cadastrar Item</a>
+        <a href="/configuracoes.html">Configurações</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1 id="titulo-pagina">Cadastrar Item</h1>
+    <p id="id-item" class="meta oculto"></p>
+
+    <div id="mensagem" class="mensagem oculto"></div>
+
+    <form id="form-cadastro" class="cartao">
+      <div class="form-grid">
+        <div class="campo">
+          <label for="categoria">Categoria</label>
+          <select id="categoria" required>
+            <option value="">Selecione...</option>
+            <option value="__outro__">Outro...</option>
+          </select>
+          <input type="text" id="categoria-outro" class="oculto" placeholder="Digite a nova categoria">
+        </div>
+
+        <div class="campo">
+          <label for="estado-conservacao">Estado de Conservação</label>
+          <select id="estado-conservacao" required>
+            <option value="">Selecione...</option>
+            <option value="__outro__">Outro...</option>
+          </select>
+          <input type="text" id="estado-conservacao-outro" class="oculto" placeholder="Digite o novo estado de conservação">
+        </div>
+
+        <div class="campo campo-full">
+          <label for="descricao">Descrição</label>
+          <textarea id="descricao" required></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="patrimonio">Patrimônio <span class="opcional">(opcional)</span></label>
+          <input type="text" id="patrimonio">
+        </div>
+
+        <div class="campo">
+          <label for="quantidade">Quantidade</label>
+          <input type="number" id="quantidade" min="1" step="1" value="1" required>
+        </div>
+
+        <div class="campo campo-full campo-localizacao">
+          <label for="localizacao">Localização</label>
+          <select id="localizacao" required>
+            <option value="">Selecione...</option>
+            <option value="__outro__">Outro...</option>
+          </select>
+          <input type="text" id="localizacao-outro" class="oculto" placeholder="Digite a nova localização">
+        </div>
+
+        <div class="campo campo-full">
+          <label for="observacoes">Observações <span class="opcional">(opcional)</span></label>
+          <textarea id="observacoes"></textarea>
+        </div>
+
+        <div class="campo campo-full">
+          <label>Anexos (fotos ou arquivos)</label>
+          <div class="anexos-botoes">
+            <button type="button" class="btn" id="btn-camera">📷 Tirar Foto</button>
+            <button type="button" class="btn" id="btn-arquivo">📎 Enviar Arquivo</button>
+          </div>
+          <input type="file" id="input-camera" accept="image/*" capture="environment" class="oculto">
+          <input type="file" id="input-arquivo" accept="image/*,.pdf,.doc,.docx,.xls,.xlsx" multiple class="oculto">
+          <div class="preview-lista" id="preview-lista"></div>
+        </div>
+
+        <div class="campo campo-full acoes-form">
+          <button type="submit" class="btn btn-primario" id="btn-enviar">Cadastrar Item</button>
+          <a href="/index.html" class="btn oculto" id="btn-cancelar">Cancelar</a>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="/js/cadastro.js"></script>
+</body>
+</html>

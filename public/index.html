@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almoxarifado - Itens</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <span class="navbar-titulo">Almoxarifado JUCEPI</span>
+      <div class="navbar-links">
+        <a href="/index.html" class="ativo">Itens</a>
+        <a href="/relatorios.html">Relatórios</a>
+        <a href="/cadastro.html">Cadastrar Item</a>
+        <a href="/configuracoes.html">Configurações</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="busca-wrap">
+      <form class="busca-caixa" id="form-busca">
+        <input type="text" id="campo-busca" placeholder="Buscar por categoria, descrição, patrimônio ou localização" autocomplete="off">
+        <button type="submit" aria-label="Buscar">🔍</button>
+      </form>
+    </div>
+
+    <div class="tabela-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Categoria</th>
+            <th>Descrição</th>
+            <th>Patrimônio</th>
+            <th>Quantidade</th>
+            <th>Estado de Conservação</th>
+            <th>Localização</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="corpo-tabela">
+          <tr><td colspan="7" class="estado-vazio">Carregando...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="paginacao">
+      <div class="paginacao-controles">
+        <span>Itens por página:</span>
+        <select id="seletor-tamanho">
+          <option value="10">10</option>
+          <option value="15">15</option>
+          <option value="50">50</option>
+        </select>
+      </div>
+      <span id="info-paginacao"></span>
+      <div class="paginacao-controles">
+        <button type="button" class="btn" id="btn-anterior">&larr; Anterior</button>
+        <button type="button" class="btn" id="btn-proxima">Próxima &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/listagem.js"></script>
+</body>
+</html>

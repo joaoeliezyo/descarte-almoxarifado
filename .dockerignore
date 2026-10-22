@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.dockerignore
+Dockerfile*
+docker-compose*
+README.md
+data/
+uploads/
+*.zip
+**/*.zip
+

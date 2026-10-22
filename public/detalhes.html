@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almoxarifado - Detalhes do Item</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <span class="navbar-titulo">Almoxarifado JUCEPI</span>
+      <div class="navbar-links">
+        <a href="/index.html" class="ativo">Itens</a>
+        <a href="/relatorios.html">Relatórios</a>
+        <a href="/cadastro.html">Cadastrar Item</a>
+        <a href="/configuracoes.html">Configurações</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="detalhes-cabecalho">
+      <a href="/index.html" class="btn">&larr; Voltar para a Lista</a>
+      <div class="botoes-acoes">
+        <a id="btn-editar" href="#" class="btn btn-primario">✏️ Editar Item</a>
+      </div>
+    </div>
+
+    <div id="mensagem" class="mensagem oculto"></div>
+
+    <div id="detalhes-conteudo" class="detalhes-grid-layout">
+      <!-- Carregando... -->
+      <div class="cartao" style="grid-column: 1 / -1; text-align: center; color: var(--cor-texto-suave); padding: 48px 16px;">
+        Carregando informações do item...
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal para Imagens -->
+  <div id="lightbox" class="lightbox oculto" role="dialog" aria-modal="true">
+    <button class="lightbox-fechar" id="lightbox-fechar" aria-label="Fechar">&times;</button>
+    <button class="lightbox-nav lightbox-nav-ant" id="lightbox-nav-ant" aria-label="Foto anterior">&#10094;</button>
+    <img class="lightbox-imagem" id="lightbox-imagem" src="" alt="Imagem ampliada">
+    <button class="lightbox-nav lightbox-nav-prox" id="lightbox-nav-prox" aria-label="Próxima foto">&#10095;</button>
+    <span class="lightbox-legenda" id="lightbox-legenda"></span>
+  </div>
+
+  <script src="/js/detalhes.js"></script>
+</body>
+</html>

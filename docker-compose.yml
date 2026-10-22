@@ -1,0 +1,17 @@
+name: almoxarifado
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: almoxarifado-app
+    restart: unless-stopped
+    ports:
+      - "${PORT:-4000}:4000"
+    environment:
+      - PORT=4000
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almoxarifado - Relatórios</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <span class="navbar-titulo">Almoxarifado JUCEPI</span>
+      <div class="navbar-links">
+        <a href="/index.html">Itens</a>
+        <a href="/relatorios.html" class="ativo">Relatórios</a>
+        <a href="/cadastro.html">Cadastrar Item</a>
+        <a href="/configuracoes.html">Configurações</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Emissão de Relatórios</h1>
+    <p class="meta">Defina os filtros e o formato desejado para a emissão do relatório.</p>
+
+    <form id="form-relatorio" class="cartao">
+      <div class="form-grid">
+        <div class="campo campo-full">
+          <label for="busca">Busca textual</label>
+          <input type="text" id="busca" placeholder="Categoria, descrição, patrimônio, localização ou estado de conservação">
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoria</label>
+          <select id="categoria">
+            <option value="">Todas</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="estado-conservacao">Estado de Conservação</label>
+          <select id="estado-conservacao">
+            <option value="">Todos</option>
+          </select>
+        </div>
+
+        <div class="campo campo-full campo-localizacao">
+          <label for="localizacao">Localização</label>
+          <input type="text" id="localizacao" placeholder="EX: SALA 101">
+        </div>
+
+        <div class="campo">
+          <label for="formato">Formato do Relatório</label>
+          <select id="formato">
+            <option value="detalhado">Relatório / PDF (Itens com Fotos)</option>
+            <option value="sintetico">Relatório Resumido / PDF (Tabela sem fotos)</option>
+            <option value="csv">Planilha Excel (CSV)</option>
+          </select>
+        </div>
+
+        <div class="campo" id="grupo-opcao-fotos" style="justify-content: center;">
+          <label class="checkbox-label" style="display: flex; align-items: center; gap: 8px; font-weight: normal; cursor: pointer; margin-top: 24px;">
+            <input type="checkbox" id="incluir-fotos" checked style="width: auto;">
+            <span>Incluir fotos dos anexos</span>
+          </label>
+        </div>
+
+        <div class="campo campo-full" style="margin-top: 8px;">
+          <button type="submit" id="btn-emitir" class="btn btn-primario">
+            <span>Emitir Relatório</span>
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="/js/relatorios.js"></script>
+</body>
+</html>

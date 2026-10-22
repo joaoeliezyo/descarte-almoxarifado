@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almoxarifado - Configurações</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <span class="navbar-titulo">Almoxarifado JUCEPI</span>
+      <div class="navbar-links">
+        <a href="/index.html">Itens</a>
+        <a href="/relatorios.html">Relatórios</a>
+        <a href="/cadastro.html">Cadastrar Item</a>
+        <a href="/configuracoes.html" class="ativo">Configurações</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Configurações</h1>
+    <p class="meta">Gerencie os valores disponíveis de Categoria e Estado de Conservação usados no cadastro de itens.</p>
+
+    <div id="mensagem" class="mensagem oculto"></div>
+
+    <div class="config-grid">
+      <section class="cartao config-secao">
+        <h2>Categorias</h2>
+        <ul class="lista-config" id="lista-categorias"></ul>
+        <form class="form-adicionar" data-caminho="categorias">
+          <input type="text" placeholder="Nova categoria" required>
+          <button type="submit" class="btn btn-primario">Adicionar</button>
+        </form>
+      </section>
+
+      <section class="cartao config-secao">
+        <h2>Estados de Conservação</h2>
+        <ul class="lista-config" id="lista-estados-conservacao"></ul>
+        <form class="form-adicionar" data-caminho="estados-conservacao">
+          <input type="text" placeholder="Novo estado de conservação" required>
+          <button type="submit" class="btn btn-primario">Adicionar</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script src="/js/configuracoes.js"></script>
+</body>
+</html>
